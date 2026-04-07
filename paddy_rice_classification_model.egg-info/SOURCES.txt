@@ -1,0 +1,9 @@
+LICENSE
+README.md
+main.py
+pyproject.toml
+paddy_rice_classification_model.egg-info/PKG-INFO
+paddy_rice_classification_model.egg-info/SOURCES.txt
+paddy_rice_classification_model.egg-info/dependency_links.txt
+paddy_rice_classification_model.egg-info/requires.txt
+paddy_rice_classification_model.egg-info/top_level.txt
