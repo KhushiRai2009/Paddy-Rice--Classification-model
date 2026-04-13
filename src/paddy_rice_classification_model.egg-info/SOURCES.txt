@@ -1,0 +1,12 @@
+LICENSE
+README.md
+pyproject.toml
+src/__init__.py
+src/data_ingestion.py
+src/data_preprocessing.py
+src/model_building.py
+src/paddy_rice_classification_model.egg-info/PKG-INFO
+src/paddy_rice_classification_model.egg-info/SOURCES.txt
+src/paddy_rice_classification_model.egg-info/dependency_links.txt
+src/paddy_rice_classification_model.egg-info/requires.txt
+src/paddy_rice_classification_model.egg-info/top_level.txt
